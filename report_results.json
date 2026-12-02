@@ -1,0 +1,117 @@
+{
+  "rows": 341003,
+  "load_seconds": 24.456979800000227,
+  "summary": {
+    "mean": 6.1467893244340965,
+    "median": 6.2,
+    "standard_deviation": 1.3763132247431435,
+    "minimum": 1.0,
+    "maximum": 10.0,
+    "25th_percentile": 5.3,
+    "75th_percentile": 7.1
+  },
+  "movies": [
+    {
+      "primaryTitle": "Sohla: Celebration Under the Grey Sky",
+      "averageRating": 10.0,
+      "numVotes": 1258
+    },
+    {
+      "primaryTitle": "I Hate Marriage",
+      "averageRating": 10.0,
+      "numVotes": 520
+    },
+    {
+      "primaryTitle": "Sweater",
+      "averageRating": 10.0,
+      "numVotes": 162
+    },
+    {
+      "primaryTitle": "Sexto Presagio",
+      "averageRating": 10.0,
+      "numVotes": 71
+    },
+    {
+      "primaryTitle": "The Red Bag",
+      "averageRating": 9.9,
+      "numVotes": 1043
+    },
+    {
+      "primaryTitle": "Maa Ramudu Andarivadu",
+      "averageRating": 9.9,
+      "numVotes": 1016
+    },
+    {
+      "primaryTitle": "Romantic Weirdos and the Land of Oddz",
+      "averageRating": 9.9,
+      "numVotes": 625
+    },
+    {
+      "primaryTitle": "Kalusha",
+      "averageRating": 9.9,
+      "numVotes": 209
+    },
+    {
+      "primaryTitle": "El Proyecto que Amenaza a M\u00e9xico",
+      "averageRating": 9.9,
+      "numVotes": 80
+    },
+    {
+      "primaryTitle": "Om Ka Hari",
+      "averageRating": 9.8,
+      "numVotes": 5031
+    }
+  ],
+  "genres": [
+    {
+      "genre": "Drama",
+      "total_numVotes": 658792310,
+      "movie_count": 159379
+    },
+    {
+      "genre": "Action",
+      "total_numVotes": 396975383,
+      "movie_count": 35972
+    },
+    {
+      "genre": "Comedy",
+      "total_numVotes": 393633516,
+      "movie_count": 84248
+    },
+    {
+      "genre": "Adventure",
+      "total_numVotes": 342944994,
+      "movie_count": 21227
+    },
+    {
+      "genre": "Crime",
+      "total_numVotes": 255782876,
+      "movie_count": 30642
+    },
+    {
+      "genre": "Thriller",
+      "total_numVotes": 230143824,
+      "movie_count": 30263
+    },
+    {
+      "genre": "Sci-Fi",
+      "total_numVotes": 162869415,
+      "movie_count": 8322
+    },
+    {
+      "genre": "Romance",
+      "total_numVotes": 158775768,
+      "movie_count": 37951
+    },
+    {
+      "genre": "Horror",
+      "total_numVotes": 141566357,
+      "movie_count": 27514
+    },
+    {
+      "genre": "Mystery",
+      "total_numVotes": 140632789,
+      "movie_count": 14001
+    }
+  ]
+}
